@@ -1,0 +1,7 @@
+flask
+python-telegram-bot==20.*
+openai
+pandas
+numpy
+scikit-learn
+torch==2.0.1+cpu --extra-index-url https://download.pytorch.org/whl/cpu
